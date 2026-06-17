@@ -1,0 +1,37 @@
+.venv
+/flagged
+transcript.txt
+/whisper.cpp
+.DS_Store
+
+# Environment variables - NEVER commit these (contains API secrets)
+.env
+
+# Database files - contain meeting data, keep local only
+*.db
+*.sqlite
+
+# Temporary audio chunks from live meeting tracker
+temp_live_chunk_*.wav
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Generated exports and downloads
+/exports/
+/downloads/
+/outputs/
+
+# Whisper temp files
+/whisper_temp/
+
+# User added rules
+.gradio/
+*.wav
+*.mp3
+test_silence.wav.json
+whisper-bin.zip
